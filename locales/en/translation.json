@@ -83,7 +83,7 @@
     "phone": "Phone",
     "message": "Message",
     "submit": "Send",
-    "phoneLabel": "+7 495 532 12 10"
+    "phoneLabel": "+7 495 532 03 04"
   },
   "faq": {
     "title": "Frequently asked <hl>questions</hl>",
@@ -400,7 +400,8 @@
     "aboutText": "Prizma is a powerful platform for BPM, ERP, reporting, and accounting — purpose-built for construction and backed by 21 years of experience.",
     "quickAccess": "Quick access",
     "contact": "Contact",
-    "phone": "+7 495 532 12 10",
+    "phone": "+7 495 532 03 04",
+    "phoneDirect": "+7 926 675 47 18",
     "email": "info@prizmaflow.com",
     "address": "Igarsky proezd 11, Moscow, Russia",
     "rights": "All rights reserved."

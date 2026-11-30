@@ -10,7 +10,7 @@ import { telHref } from "../utils/phone";
 const Footer: React.FC = () => {
   const { t } = useTranslation();
   const year = new Date().getFullYear();
-  const phone = t("footer.phone");
+  const phones = [t("footer.phone"), t("footer.phoneDirect")];
 
   return (
     <footer className="bg-gradient-to-b from-brand-950 to-[#0f1b3d] text-white">
@@ -26,12 +26,15 @@ const Footer: React.FC = () => {
             </div>
             <div className="mt-10">
               <div className="text-sm text-white/70">{t("contact.phoneLabel")}</div>
-              <a
-                href={telHref(phone)}
-                className="mt-1 inline-block font-display text-2xl text-white transition hover:text-brand-300 sm:text-3xl"
-              >
-                {phone}
-              </a>
+              {phones.map((phone) => (
+                <a
+                  key={phone}
+                  href={telHref(phone)}
+                  className="mt-1 block w-fit font-display text-2xl text-white transition hover:text-brand-300 sm:text-3xl"
+                >
+                  {phone}
+                </a>
+              ))}
             </div>
             <div className="mt-6 flex gap-5">
               <SocialIcon href="https://www.linkedin.com/company/prizma-flow/" label="LinkedIn">
@@ -83,11 +86,13 @@ const Footer: React.FC = () => {
                 {t("footer.contact")}
               </h4>
               <ul className="mt-5 space-y-3 text-[15px] text-white/80">
-                <li>
-                  <a href={telHref(phone)} className="transition hover:text-white">
-                    {phone}
-                  </a>
-                </li>
+                {phones.map((phone) => (
+                  <li key={phone}>
+                    <a href={telHref(phone)} className="transition hover:text-white">
+                      {phone}
+                    </a>
+                  </li>
+                ))}
                 <li>
                   <a href={`mailto:${t("footer.email")}`} className="transition hover:text-white">
                     {t("footer.email")}

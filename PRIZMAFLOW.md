@@ -13,7 +13,7 @@ This document is the canonical reference for the new landing page. All copy in t
 - **Primary vertical:** Construction (инша́ат / строительная отрасль)
 - **Experience:** 21 years
 - **HQ:** Игарский проезд, 11, Москва, Россия (Igarskiy proezd 11, Moscow, Russia)
-- **Phone:** +7 495 532 12 10
+- **Phone:** +7 495 532 03 04
 - **Email:** info@prizmaflow.com
 - **Social:** YouTube (@PrizmaFlow), LinkedIn (Prizma Flow), VK (@prizmaflow)
 - **Apps:** iOS (App Store), Android (Google Play)
@@ -148,7 +148,7 @@ Each card has a 2–3 sentence body in the original site. Stored full text in §
 - **Eyebrow:** ОЗНАКОМЬТЕСЬ С НАШИМ ПРОДУКТОМ
 - **Headline:** ЗАЯВКА НА ДЕМО
 - **Body:** «Prizma — это мощное программное обеспечение для управления бизнес-процессами и ERP, предназначенное для множества отраслей. Оптимизируйте процессы, повысьте эффективность, снизьте затраты и обеспечьте своевременное завершение проектов.»
-- **Phone CTA:** +7 495 532 12 10
+- **Phone CTA:** +7 495 532 03 04
 - **Form label:** «Пожалуйста, заполните информацию в форме»
 - **Submit:** Отправить
 
