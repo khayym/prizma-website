@@ -83,7 +83,7 @@
     "phone": "Telefon",
     "message": "Mesajınız",
     "submit": "Gönder",
-    "phoneLabel": "+7 495 532 12 10"
+    "phoneLabel": "+7 495 532 03 04"
   },
   "faq": {
     "title": "Sıkça sorulan <hl>sorular</hl>",
@@ -400,7 +400,8 @@
     "aboutText": "Prizma, inşaat sektörü için tasarlanmış BPM, ERP, raporlama ve muhasebe platformudur. 21 yıllık deneyimle.",
     "quickAccess": "Hızlı erişim",
     "contact": "İletişim",
-    "phone": "+7 495 532 12 10",
+    "phone": "+7 495 532 03 04",
+    "phoneDirect": "+7 926 675 47 18",
     "email": "info@prizmaflow.com",
     "address": "Igarsky proezd 11, Moskova, Rusya",
     "rights": "Tüm hakları saklıdır."

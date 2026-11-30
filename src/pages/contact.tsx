@@ -37,40 +37,37 @@ const ContactPage: React.FC = () => {
   >("idle");
   const sent = status === "success";
 
-  const phone = t("footer.phone");
+  const phones = [t("footer.phone"), t("footer.phoneDirect")];
   const email = t("footer.email");
 
   const cards: {
     key: string;
     label: string;
-    value: string;
-    href?: string;
+    lines: { value: string; href?: string }[];
     glyph: GlyphName;
   }[] = [
     {
       key: "phone",
       label: t("contact.phoneLabel"),
-      value: phone,
-      href: telHref(phone),
+      lines: phones.map((phone) => ({ value: phone, href: telHref(phone) })),
       glyph: "phone",
     },
     {
       key: "email",
       label: t("contact.emailLabel"),
-      value: email,
-      href: `mailto:${email}`,
+      lines: [{ value: email, href: `mailto:${email}` }],
       glyph: "mail",
     },
     {
       key: "address",
       label: t("contact.addressLabel"),
-      value: t("footer.address"),
+      lines: [{ value: t("footer.address") }],
       glyph: "pin",
     },
     {
       key: "hours",
       label: t("contact.hoursLabel"),
-      value: t("contact.hours"),
+      lines: [{ value: t("contact.hours") }],
       glyph: "clock",
     },
   ];
@@ -95,15 +92,20 @@ const ContactPage: React.FC = () => {
                   <div className="mt-4 text-sm font-semibold text-ink-900">
                     {c.label}
                   </div>
-                  {c.href ? (
-                    <a
-                      href={c.href}
-                      className="mt-1 block text-sm text-ink-600 transition hover:text-brand-700"
-                    >
-                      {c.value}
-                    </a>
-                  ) : (
-                    <div className="mt-1 text-sm text-ink-600">{c.value}</div>
+                  {c.lines.map((line) =>
+                    line.href ? (
+                      <a
+                        key={line.value}
+                        href={line.href}
+                        className="mt-1 block text-sm text-ink-600 transition hover:text-brand-700"
+                      >
+                        {line.value}
+                      </a>
+                    ) : (
+                      <div key={line.value} className="mt-1 text-sm text-ink-600">
+                        {line.value}
+                      </div>
+                    ),
                   )}
                 </div>
               ))}
